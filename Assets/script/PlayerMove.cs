@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
 
-public class PlayerMove1 : MonoBehaviour
+public class PlayerMove : MonoBehaviour
 {
     [SerializeField] private CharacterController controller;
     [SerializeField] private Transform cameraTransform;
