@@ -1,0 +1,4 @@
+repository "latihan/latihan@18968523258704@cloud"
+  path "/"
+    br "/main"
+    co "/main"
